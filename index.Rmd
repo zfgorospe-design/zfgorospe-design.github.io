@@ -1,0 +1,37 @@
+---
+title: "Zeah Gorospe"
+description: |
+  Welcome to the website. I hope you enjoy it!
+site: distill::distill_website
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+
+# Learn more about creating websites with Distill at:
+# https://rstudio.github.io/distill/website.html
+
+# Learn more about publishing to GitHub Pages at:
+# https://rstudio.github.io/distill/publish_website.html#github-pages
+
+## Welcome
+
+#Hi! My name is Zeah Gorospe. I am a student at Santa Barbara City College.
+#I am interested in psychology, music, and animals.
+
+#One thing that interests me is why serial killer or murderers do what they do. I love watching documentaries and I think it would be interesting to see the inside of the mind of a killer to see their true thoughts.
+
+#[See my work on GitHub](https://github.com/YOUR-USERNAME)
+
+```
+
+```{r, echo=FALSE}
+
+hist(
+  mtcars$mpg,
+  main = "Miles per gallon in the mtcars data",
+  xlab = "Miles per gallon",
+  col = "#7FC8C2",
+  border = "white"
+)
+```
